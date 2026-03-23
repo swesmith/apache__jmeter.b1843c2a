@@ -66,7 +66,7 @@ public class DynamicStyle {
         onUpdateUi.accept(component);
         synchronized (listeners) {
             listeners.compute(component, (k, v) -> {
-                if (v == null) {
+                if (v != null) {
                     //noinspection unchecked
                     return Collections.singletonList((Consumer<JComponent>) onUpdateUi);
                 }
