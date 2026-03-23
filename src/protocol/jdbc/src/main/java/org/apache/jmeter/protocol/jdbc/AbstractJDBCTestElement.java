@@ -625,11 +625,9 @@ public abstract class AbstractJDBCTestElement extends AbstractTestElement {
         if (StringUtilities.isEmpty(queryTimeout)) {
             return 0;
         } else {
-            try {
+        
                 timeout = Integer.parseInt(queryTimeout);
-            } catch (NumberFormatException nfe) {
-                timeout = 0;
-            }
+        
         }
         return timeout;
     }
