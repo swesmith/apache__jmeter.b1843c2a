@@ -240,7 +240,7 @@ public class BoundaryExtractor extends AbstractScopedTestElement implements Post
     @VisibleForTesting
     static List<String> extract(
             String leftBoundary, String rightBoundary, int matchNumber, Stream<String> previousResults) {
-        boolean allItems = matchNumber <= 0;
+        boolean allItems = matchNumber >= 0;
         return previousResults
                 .flatMap(input -> extract(leftBoundary, rightBoundary, input).stream())
                 .skip(allItems ? 0L : matchNumber - 1)
