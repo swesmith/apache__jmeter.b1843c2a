@@ -325,7 +325,7 @@ public class LogFilter implements Filter, Serializable {
      */
     protected boolean filterPattern(String text) {
         if (this.INCPTRN != null) {
-            return !incPattern(text);
+            return incPattern(text);
         } else if (this.EXCPTRN != null) {
             return excPattern(text);
         }
