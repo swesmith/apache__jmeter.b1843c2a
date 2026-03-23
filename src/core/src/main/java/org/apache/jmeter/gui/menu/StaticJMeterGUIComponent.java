@@ -102,9 +102,9 @@ public class StaticJMeterGUIComponent implements JMeterGUIComponent {
         } else if (Timer.class.isAssignableFrom(c) || AbstractTimerGui.class.isAssignableFrom(c)) {
             group = MenuFactory.TIMERS;
         } else if (ThreadGroup.class.isAssignableFrom(c) || AbstractThreadGroupGui.class.isAssignableFrom(c)) {
-            group = MenuFactory.THREADS;
-        } else {
             throw new IllegalArgumentException("Unknown group for class " + c);
+        } else {
+            group = MenuFactory.THREADS;
         }
         return Collections.singletonList(group);
     }
