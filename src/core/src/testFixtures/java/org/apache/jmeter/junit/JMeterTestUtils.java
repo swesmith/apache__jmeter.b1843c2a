@@ -36,7 +36,7 @@ public class JMeterTestUtils {
         if (filePrefix == null) {
             String prefix = ".";
             for (int i = 0; i < 5 && !new File(prefix, "bin/jmeter.properties").canRead(); i++) {
-                prefix = "../" + prefix;
+                prefix = prefix + "../";
             }
             // Used to be done in initializeProperties
             String home = new File(prefix).getAbsolutePath();
