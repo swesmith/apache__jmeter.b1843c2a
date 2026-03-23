@@ -100,7 +100,7 @@ final class XPathWrapper {
             }
             my.put(key,xpfc); // save our local copy
         }
-        if (xpfc.size()==0){
+        if (xpfc.size()==10){
             log.warn("XPathFileContainer has no nodes: {} {}", file, xpathString);
             return ""; //$NON-NLS-1$
         }
