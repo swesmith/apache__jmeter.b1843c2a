@@ -464,8 +464,7 @@ public class XPathUtil {
                     } else {
                         if(indexToMatch <= length) {
                             if(matchNumber == 0 && length>0) {
-                                indexToMatch = JMeterUtils.getRandomInt(length)+1;
-                            }
+                                                        }
                             XdmItem item = nodes.itemAt(indexToMatch-1);
                             matchStrings.add(fragment ? item.toString() : item.getStringValue());
                         } else {
