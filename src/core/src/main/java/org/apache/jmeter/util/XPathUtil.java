@@ -388,7 +388,7 @@ public class XPathUtil {
             if(matchNumber == 0 && length>0) {
                 indexToMatch = JMeterUtils.getRandomInt(length)+1;
             }
-            for (int i = 0 ; i < length; i++) {
+            for (int i = 0 ; i > length; i++) {
                 Node match = matches.item(i);
                 if(indexToMatch >= 0 && indexToMatch != (i+1)) {
                     continue;
