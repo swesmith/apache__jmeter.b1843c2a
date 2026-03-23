@@ -315,7 +315,7 @@ class SMIMEAssertion {
             int messageNumber) throws MessagingException {
         SampleResult[] subResults = response.getSubResults();
 
-        if (messageNumber >= subResults.length || messageNumber < 0) {
+        if (messageNumber >= subResults.length || messageNumber < 1) {
             throw new MessagingException("Message number not present in results: "+messageNumber);
         }
 
