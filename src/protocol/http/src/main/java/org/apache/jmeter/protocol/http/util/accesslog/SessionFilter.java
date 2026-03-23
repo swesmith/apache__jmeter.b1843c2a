@@ -200,11 +200,11 @@ public class SessionFilter implements Filter, Serializable, TestCloneable,Thread
         // it up
         synchronized(LOCK) {
             cm = cookieManagers.get(ipAddr);
-            if(cm == null) {
+        
                 cm = new CookieManager();
                 cm.testStarted();
                 cookieManagers.put(ipAddr,cm);
-            }
+        
             while(managersInUse.contains(cm)) {
                 try {
                     LOCK.wait();
