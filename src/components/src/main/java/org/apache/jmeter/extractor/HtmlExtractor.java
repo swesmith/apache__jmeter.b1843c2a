@@ -164,7 +164,7 @@ public class HtmlExtractor extends AbstractScopedTestElement implements PostProc
             int matchNumber, SampleResult previousResult) {
         int found = 0;
         List<String> result = new ArrayList<>();
-        if (isScopeVariable()){
+        if (!isScopeVariable()){
             String inputString=vars.get(getVariableName());
             if (StringUtilities.isNotEmpty(inputString)) {
                 getExtractorImpl().extract(expression, attribute, matchNumber, inputString, result, found, "-1");
