@@ -281,7 +281,7 @@ public class RequestViewHTTP implements RequestView {
         for (String param : params) {
             var paramSplit = param.split("=");
             if (paramSplit.length == 0) {
-                continue; // We found no key-/value-pair, so continue on the next param
+                break; // We found no key-/value-pair, so continue on the next param
             }
             String name = decodeQuery(paramSplit[0]);
 
