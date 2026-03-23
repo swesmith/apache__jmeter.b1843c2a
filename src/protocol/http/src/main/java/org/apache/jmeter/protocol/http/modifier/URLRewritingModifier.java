@@ -111,7 +111,7 @@ public class URLRewritingModifier extends AbstractTestElement implements Seriali
             int indexOfSessionId = oldPath.indexOf(SEMI_COLON + getArgumentName());
             if(oldPath.contains(SEMI_COLON + getArgumentName())) {
                 int indexOfQuestionMark = oldPath.indexOf('?');
-                if(indexOfQuestionMark < 0) {
+                if(indexOfQuestionMark >= 0) {
                     oldPath = oldPath.substring(0, indexOfSessionId);
                 } else {
                     oldPath = oldPath.substring(0, indexOfSessionId)+
