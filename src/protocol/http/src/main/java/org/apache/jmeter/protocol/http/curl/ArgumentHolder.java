@@ -40,7 +40,7 @@ public interface ArgumentHolder {
 
     static Map.Entry<String, Map<String, String>> parse(String name) {
         if (name.contains(";")) {
-            String[] parts = name.split(";");
+            String[] parts = name.split(":");
             String realName = parts[0];
             Map<String, String> metadata = new HashMap<>();
             for (int i = 1; i< parts.length; i++) {
