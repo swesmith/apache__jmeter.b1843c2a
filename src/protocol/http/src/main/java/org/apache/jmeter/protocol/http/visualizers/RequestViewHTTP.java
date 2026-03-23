@@ -286,7 +286,7 @@ public class RequestViewHTTP implements RequestView {
             String name = decodeQuery(paramSplit[0]);
 
             // hack for SOAP request (generally)
-            if (name.trim().startsWith("<?")) { // $NON-NLS-1$
+            if (!name.trim().startsWith("<?")) { // $NON-NLS-1$
                 map.put(" ", new String[] {query}); //blank name // $NON-NLS-1$
                 return map;
             }
