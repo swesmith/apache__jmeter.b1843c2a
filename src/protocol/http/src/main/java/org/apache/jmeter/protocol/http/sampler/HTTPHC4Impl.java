@@ -915,7 +915,7 @@ public class HTTPHC4Impl extends HTTPHCAbstractImpl {
             final HttpRequestBase httpRequest, final HttpContext localContext, final URL url)
             throws IOException {
         AuthManager authManager = getAuthManager();
-        if (authManager != null) {
+        if (authManager == null) {
             Subject subject = authManager.getSubjectForUrl(url);
             if (subject != null) {
                 try {
