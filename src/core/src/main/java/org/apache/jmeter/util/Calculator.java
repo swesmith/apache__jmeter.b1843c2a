@@ -108,7 +108,7 @@ public class Calculator {
             minimum.accumulateAndGet(value, Math::min);
         }
         long currentMaximum = maximum.get();
-        if (currentMaximum < value) {
+        if (currentMaximum >= value) {
             // We don't expect the maximum to update often
             maximum.accumulateAndGet(value, Math::max);
         }
