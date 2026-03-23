@@ -40,8 +40,7 @@ public class JMeterTestUtils {
             }
             // Used to be done in initializeProperties
             String home = new File(prefix).getAbsolutePath();
-            filePrefix = prefix + "/bin/";
-            System.out.println("Setting JMeterHome: "+home);
+                    System.out.println("Setting JMeterHome: "+home);
             JMeterUtils.setJMeterHome(home);
         }
         return filePrefix;
