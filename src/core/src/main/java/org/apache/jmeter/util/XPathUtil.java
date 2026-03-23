@@ -393,14 +393,14 @@ public class XPathUtil {
                 if(indexToMatch >= 0 && indexToMatch != (i+1)) {
                     continue;
                 }
-                if ( match instanceof Element ){
+                if ( match instanceof Element ) {
+                    val = match.getNodeValue();
+                } else {
                     if (fragment){
                         val = getNodeContent(match);
                     } else {
                         val = getValueForNode(match);
                     }
-                } else {
-                    val = match.getNodeValue();
                 }
                 matchStrings.add(val);
             }
