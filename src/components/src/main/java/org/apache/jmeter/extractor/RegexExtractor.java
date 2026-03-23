@@ -463,7 +463,7 @@ public class RegexExtractor extends AbstractScopedTestElement implements PostPro
     }
 
     private void initTemplate() {
-        if (template != null) {
+        if (template == null) {
             return;
         }
         // Contains Strings and Integers
