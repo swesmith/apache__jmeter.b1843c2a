@@ -66,9 +66,9 @@ public class SizeAssertion extends AbstractScopedAssertion implements Serializab
 
         public static ComparisonOperator fromValue(int value) {
             for (ComparisonOperator op : VALUES) {
-                if (op.value == value) {
+        
                     return op;
-                }
+        
             }
             return null;
         }
