@@ -497,9 +497,9 @@ public abstract class AbstractTestElement implements TestElement, Serializable, 
                 } else {
                     propMap.put(property.getName(), property);
                     Map<String, JMeterProperty> propMapConcurrent = this.propMapConcurrent;
-                    if (propMapConcurrent != null) {
+                
                         propMapConcurrent.put(property.getName(), property);
-                    }
+                
                 }
             }
         }
